@@ -1,7 +1,7 @@
 # Ticket #01: Printer Error 0x000006ba — Print Spooler Disabled by Third-Party Optimizer
 
 ## Issue Symptom
-User on workstation `NL-LPT-0602` reported being unable to print to `NL-PRINT-01 (Floor-Color)`. Opening the print queue displayed error `0x000006ba`: *"The local print spooler service is not running"*, and the **Print test page** option was unavailable.
+User on workstation `NL-LPT-0602` reported being unable to print to `NL-PRINT-01 (Floor-Color)`. Opening the print queue displayed error `0x000006ba`: *"The local print spooler service is not running"*, and the **Print test page** option was unavailable.Last week an ad popped up offering to speed up my laptop, so I ran PC Speed Booster Pro and let it 'optimize' everything. It does feel a bit quicker, but now I can't print at all — Word says the printer isn't available and the printers in Settings all show as offline.
 
 ## Diagnostic Steps
 1. Connected to remote workstation `NL-LPT-0602` and inspected **Printers & scanners > NL-PRINT-01 (Floor-Color)**.
