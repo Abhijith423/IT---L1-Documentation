@@ -5,7 +5,7 @@ HR (Priya) submitted onboarding request **INC9261741** to provision a new Active
 
 ## Diagnostic Steps
 1. Reviewed approved onboarding request details (`Name: Morgan Ellis`, `Role: HR Coordinator`, `Department/OU: Human Resources`).
-2. Verified in **Active Directory** that no duplicate user object existed for `mellis@northline.corp`.
+2. Verified in **Active Directory** that no duplicate user object existed.
 3. Located the target Organizational Unit path: `Corp / Employees / Human Resources`.
 
 ## Root Cause
@@ -13,10 +13,10 @@ New employee Active Directory account required provisioning directly inside the 
 
 ## Resolution Steps
 1. Navigated to the **`Corp / Employees / Human Resources`** Organizational Unit in **Active Directory**.
-2. Created the new user object for **Morgan Ellis** (`mellis@northline.corp`).
+2. Created the new user object for **Morgan Ellis** (`mellis@n.corp`).
 3. Configured user profile attributes under **Properties > General**:
    * **Display name:** `Morgan Ellis`
-   * **E-mail:** `mellis@northline.corp`
+   * **E-mail:** `mellis@n.corp`
    * **Title:** `HR coordinator`
    * **Department:** `Human Resources`
    * **OU:** `Corp / Employees / Human Resources`
