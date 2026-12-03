@@ -1,0 +1,38 @@
+# Company Systems Unreachable – Ravi Patel (Finance)
+
+## Situation
+
+Ravi Patel from Finance reported that he could access **normal websites**, but **nothing of the company's would load** on his laptop:
+
+- Intranet — error
+- HR portal — error
+- File shares — error
+
+The issue started when he opened his laptop that morning.
+
+## Diagnosis
+
+Accessed Ravi's PC and checked **Network settings → Manage known networks**. Found **two networks** configured on the machine, one of which was the **guest network**.
+
+The laptop was connecting via the guest network, which has no access to internal company systems.
+
+## Resolution Steps
+
+1. Remotely accessed Ravi's PC.
+2. Opened **Network settings → Manage known networks**.
+3. Identified **two saved networks**, including the **guest Wi-Fi**.
+4. **Removed the guest Wi-Fi** network from the list.
+5. Connected the laptop to the **company Wi-Fi**.
+6. Verified access to company systems.
+
+## Outcome
+
+- Guest Wi-Fi removed and company Wi-Fi connected.
+- Intranet, HR portal and file shares now load correctly.
+- Issue confirmed resolved.
+
+## Notes
+
+- The laptop had been connecting to the **guest network**, which allows internet access but blocks internal company resources.
+- Removing the guest network from saved networks prevents the laptop from auto-connecting to it again.
+- If the issue recurs, check **Manage known networks** for unwanted saved networks.
