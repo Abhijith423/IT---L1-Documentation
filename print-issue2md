@@ -1,0 +1,38 @@
+# Print Queue Stuck – Fatima El-Sayed (Northline PrintStation C33)
+
+## Situation
+
+Fatima El-Sayed from Customer Success reported that her **printing was backed up**: there were **3 documents in her queue** and nothing was coming out of **Northline PrintStation C33 — 1st Floor Front Desk**.
+
+**Other people were printing to it without any problem**, so the printer itself was working. Fatima was **worried she had broken something**.
+
+## Diagnosis
+
+Since other users were printing successfully to the same device, the printer, network and driver were all working — the problem was the **stuck print jobs in Fatima's own queue**.
+
+One of the documents in the queue was in an **errored state**, which **blocked the jobs behind it** from printing. This is why nothing came out despite the printer being healthy.
+
+## Resolution Steps
+
+1. Confirmed other users could print to the same printer — ruling out the printer itself.
+2. Opened Fatima's **print queue** and checked the status of the 3 documents.
+3. Identified the **errored print job** that was blocking the queue.
+4. **Removed the errored print file**.
+5. Confirmed the remaining jobs began printing.
+6. Verified all documents printed successfully from Northline PrintStation C33.
+7. Reassured Fatima she had **not broken anything** — the error was in the queue, not caused by her.
+
+## Outcome
+
+- Errored print job removed from the queue.
+- Remaining documents printed successfully.
+- Fatima's queue is clear and printing works normally.
+- Issue confirmed fixed.
+
+## Notes
+
+- **Other users printing successfully** was the key clue — it ruled out the printer, network and driver, and pointed to Fatima's local queue.
+- A **single errored job blocks everything behind it** — clearing the errored job is usually enough to get the rest moving.
+- Fatima's concern that she had "broken something" was unfounded — this is a normal queue failure, not user error.
+- If jobs repeatedly error on this printer, check the **driver** and the **document type** (e.g. large PDFs or unusual fonts are common culprits).
+- Related: see the **Northline PrintStation C33 toner warning** ticket — same device, different issue.
