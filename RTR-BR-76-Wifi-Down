@@ -1,0 +1,43 @@
+# Guest Wi-Fi Down – RTR-BR-76 Interface X2 (Giddings Branch)
+
+## Situation
+
+Northline Monitor raised a warning:
+
+- **Host:** RTR-BR-76 (10.10.20.76)
+- **Check:** interface X2 (guest wireless)
+- **State:** Down
+
+Aisha in Giddings reported that **visitors could join the guest Wi-Fi but got no internet**. **Staff were fine.**
+
+## Diagnosis
+
+The monitoring alert and the user report pointed to the same fault: the **guest wireless interface (X2) on RTR-BR-76 was down**.
+
+Visitors could still **associate with the guest Wi-Fi** (the wireless side accepted them), but with the **guest interface down**, their traffic had no path to the internet. Staff were unaffected because they use a **different network/interface**, which was up.
+
+## Resolution Steps
+
+1. Confirmed the monitoring warning: **interface X2 (guest wireless) on RTR-BR-76 was down**.
+2. Confirmed the user report matched: visitors could join the guest Wi-Fi but had **no internet**, while staff were fine.
+3. Connected to **RTR-BR-76**.
+4. **Brought the X2 interface back up** (re-enabled the interface / cleared the down state).
+5. Confirmed **X2 showed as up** on the router.
+6. Confirmed monitoring cleared the warning.
+7. Verified with Aisha that **visitors could join the guest Wi-Fi and get internet**.
+
+## Outcome
+
+- Interface X2 (guest wireless) on RTR-BR-76 brought back up.
+- Monitoring warning cleared.
+- Visitors can join the guest Wi-Fi and reach the internet.
+- Staff network unaffected throughout.
+- Issue confirmed fixed.
+
+## Notes
+
+- The **monitoring alert and the user report were the same fault** — interface X2 down on RTR-BR-76.
+- **Visitors could still join the Wi-Fi** because the wireless side accepted them; the **guest interface being down** meant no internet path. Worth remembering: "can join but no internet" on a guest network often means the **guest uplink/interface** is down, not the wireless.
+- **Staff were fine** because they use a different network/interface — a useful confirmation that the fault was isolated to the guest path.
+- Worth checking **why X2 went down** — the interface may have flapped, or there may be an underlying link/cable/port issue. If it recurs, check the **interface error counters and logs** on RTR-BR-76.
+- Related: see the **fourth floor switch monitoring** ticket — another case where monitoring flagged a network device fault before users reported it.
